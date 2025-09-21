@@ -1,0 +1,23 @@
+<sensors>
+    <sensor>
+        <id>EMG001</id>
+        <temperature>4.5</temperature>
+        <battery>87</battery>
+        <timestamp>1750921000</timestamp>
+        <department>Emergency</department>
+    </sensor>
+    <sensor>
+        <id>PHR001</id>
+        <temperature>8.9</temperature>
+        <battery>60</battery>
+        <timestamp>1750921000</timestamp>
+        <department>Pharmacy</department>
+    </sensor>
+    <sensor>
+        <id>LAB001</id>
+        <temperature>2.3</temperature>
+        <battery>50</battery>
+        <timestamp>1750921000</timestamp>
+        <department>Lab</department>
+    </sensor>
+</sensors>
